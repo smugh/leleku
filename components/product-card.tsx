@@ -58,7 +58,7 @@ export function ProductCard({
 
           <div className="mt-1 flex items-center gap-1 text-xs text-muted-foreground">
             <MapPin className="size-3.5 shrink-0" />
-            <span className="truncate">{product.location}</span>
+            <span className="truncate text-[10px]">{product.location}</span>
           </div>
 
           <p className="mt-2 text-xs text-muted-foreground">
